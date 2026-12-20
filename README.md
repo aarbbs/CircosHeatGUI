@@ -64,9 +64,7 @@ G03,-59,30,51,34,-24,141,0,27
 
 本工具的绘图方法参考了 [iioio.com 姜十三论坛《基于 aardio + R 的环形热图绘图工具》](https://iioio.com/post/7)。当前版本用 Go 实现计算与矢量绘图，桌面界面基于 [MyGo 1.0.0-beta.14](https://github.com/egoist/mygo/releases/tag/v1.0.0-beta.14) 构建，沿用 [Lobe MyGo](https://github.com/lobehub/lobe-mygo) 的图标与控件样式。点击软件左下角的“软件来源 iioio.com”可在浏览器中查看原文。
 
-## 分享与开发
-
-[下载文章与配图素材包](https://github.com/aarbbs/CircosHeatGUI/releases/latest/download/CircosHeatGUI-%E5%88%86%E4%BA%AB%E7%B4%A0%E6%9D%90.zip)。解压后打开 `CircosHeatGUI.md` 即可预览正文。`images` 里有界面截图、热图全图、缺口特写和两张缩放示意图，`examples` 里有示例数据和矢量 PDF。发帖时可以把这些文件作为附件，并将文中的本地链接替换为附件地址。
+## 开发
 
 Windows x64 便携包包含未签名的可执行文件、示例 CSV、示例 PDF 和[第三方许可声明](https://github.com/aarbbs/CircosHeatGUI/releases/latest/download/THIRD-PARTY-NOTICES.txt)。项目结构、源码构建、命令行导出和回归测试见[开发说明](docs/development.md)。
 
