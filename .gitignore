@@ -1,0 +1,10 @@
+/tmp/
+/build/
+/circosheat
+/circosheat.exe
+*.test
+*.test.exe
+*.out
+.idea/
+.vscode/
+Thumbs.db
