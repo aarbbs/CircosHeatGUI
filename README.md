@@ -6,7 +6,7 @@
 
 ![CircosHeatGUI 主界面，左侧导入和调整参数，右侧预览环形热图](docs/images/CircosHeatGUI.png)
 
-[下载 Windows x64 便携包](dist/CircosHeatGUI-windows-amd64.zip) · [单独获取 EXE](dist/CircosHeatGUI.exe) · [示例 CSV](examples/demo.csv) · [示例 PDF](examples/demo.pdf)
+[下载 Windows x64 便携包](https://github.com/aarbbs/CircosHeatGUI/releases/latest/download/CircosHeatGUI-windows-amd64.zip) · [单独获取 EXE](https://github.com/aarbbs/CircosHeatGUI/releases/latest/download/CircosHeatGUI.exe) · [示例 CSV](examples/demo.csv) · [示例 PDF](examples/demo.pdf)
 
 ## 先用内置示例画一张图
 
@@ -66,7 +66,7 @@ G03,-59,30,51,34,-24,141,0,27
 
 ## 分享与开发
 
-[下载文章与配图素材包](dist/CircosHeatGUI-分享素材.zip)。解压后打开 `CircosHeatGUI.md` 即可预览正文。`images` 里有界面截图、热图全图、缺口特写和两张缩放示意图，`examples` 里有示例数据和矢量 PDF。发帖时可以把这些文件作为附件，并将文中的本地链接替换为附件地址。
+[下载文章与配图素材包](https://github.com/aarbbs/CircosHeatGUI/releases/latest/download/CircosHeatGUI-%E5%88%86%E4%BA%AB%E7%B4%A0%E6%9D%90.zip)。解压后打开 `CircosHeatGUI.md` 即可预览正文。`images` 里有界面截图、热图全图、缺口特写和两张缩放示意图，`examples` 里有示例数据和矢量 PDF。发帖时可以把这些文件作为附件，并将文中的本地链接替换为附件地址。
 
-Windows x64 便携包包含未签名的可执行文件、示例 CSV、示例 PDF 和[第三方许可声明](dist/THIRD-PARTY-NOTICES.txt)。项目结构、源码构建、命令行导出和回归测试见[开发说明](docs/development.md)。
+Windows x64 便携包包含未签名的可执行文件、示例 CSV、示例 PDF 和[第三方许可声明](https://github.com/aarbbs/CircosHeatGUI/releases/latest/download/THIRD-PARTY-NOTICES.txt)。项目结构、源码构建、命令行导出和回归测试见[开发说明](docs/development.md)。
 

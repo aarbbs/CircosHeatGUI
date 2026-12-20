@@ -16,7 +16,7 @@
 | [examples](../examples) | 内置示例的原始数据和当前版本生成的 PDF |
 | [testdata](../testdata) | 回归用 CSV、数值摘要、历史参考图和基准环境记录 |
 | [docs/images](images) | 界面截图、示例 PDF 渲染图和缺口局部图 |
-| [dist](../dist) | Windows x64 可执行文件、第三方许可和发布包 |
+| `dist/` | 本地构建输出：Windows x64 可执行文件、第三方许可和发布包；已加入 `.gitignore`，发布产物上传到 Release 资产 |
 
 `heatmap.Parse` 或 `heatmap.Open` 生成一份已完成聚类的 `Document`。修改角度、字号或显示选项时，`Document.Layout` 复用聚类结果，计算预览和 PDF 共用的 `Chart`。桌面端只在绘制时应用缩放、平移和裁剪。屏幕字体与抗锯齿效果可能和 PDF 阅读器略有差别。
 
@@ -79,7 +79,7 @@ Remove-Item Env:CIRCOS_SCREENSHOTS
 
 ## 更新发布包
 
-确认测试通过后，用当前构建重新导出示例，再将程序、示例和[第三方许可](../dist/THIRD-PARTY-NOTICES.txt) 放入同一个 ZIP。更新依赖时一并核对许可声明。内嵌的 sRGB IEC61966-2.1 配置保留原始 Hewlett-Packard 版权信息。
+确认测试通过后，用当前构建重新导出示例，再将程序、示例和 `dist/THIRD-PARTY-NOTICES.txt` 放入同一个 ZIP。`dist/` 只是本地构建目录，已加入 `.gitignore`，产物通过 Release 资产分发。更新依赖时一并核对许可声明。内嵌的 sRGB IEC61966-2.1 配置保留原始 Hewlett-Packard 版权信息。
 
 ```powershell
 $p = Start-Process -FilePath '.\dist\CircosHeatGUI.exe' -ArgumentList '"examples/demo.csv" "examples/demo.pdf"' -Wait -PassThru -WindowStyle Hidden

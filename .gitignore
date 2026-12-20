@@ -30,6 +30,7 @@ go.work.sum
 # Local build output
 /tmp/
 /build/
+/dist/
 /circosheat
 /circosheat.exe
 
